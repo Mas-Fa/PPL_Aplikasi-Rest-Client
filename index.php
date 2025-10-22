@@ -6,7 +6,7 @@ include("config/config.php");
 $api_key="bb2b2e0a12c44f62a8d562e44f0de34e";
  
 //url api untuk ambil berita headline di Indonesia
-$url = "https://newsapi.org/v2/everything?q=indonesia&apiKey=".$api_key;
+$url = "https://newsapi.org/v2/top-headlines?country=us&category=technology&apiKey=".$api_key;
  
 //menyimpan hasil dalam variabel
 $data=http_request_get($url);
